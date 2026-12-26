@@ -1,0 +1,142 @@
+{
+  "name": "vico",
+  "owner": {
+    "name": "Qwazertyx"
+  },
+  "description": "Mon setup Claude Code : un plugin par type de projet, avec les skills tiers relus et épinglés.",
+  "allowCrossMarketplaceDependenciesOn": [
+    "claude-plugins-official"
+  ],
+  "plugins": [
+    {
+      "name": "base",
+      "category": "base",
+      "source": "./plugins/base",
+      "description": "À installer partout : démarrer un projet, livrer, faire le bilan."
+    },
+    {
+      "name": "web",
+      "category": "web",
+      "source": "./plugins/web",
+      "description": "Sites et apps web : design, tests navigateur, Vercel, TypeScript."
+    },
+    {
+      "name": "web-3d",
+      "category": "web",
+      "source": "./plugins/web-3d",
+      "description": "Tout le pack web, plus Three.js."
+    },
+    {
+      "name": "jeu-godot",
+      "category": "jeux-video",
+      "source": "./plugins/jeu-godot",
+      "description": "Jeux vidéo avec Godot 4 : prototype, tests sans affichage, exe Windows."
+    },
+    {
+      "name": "minecraft",
+      "category": "jeux-video",
+      "source": "./plugins/minecraft",
+      "description": "Mods, plugins et serveurs Minecraft."
+    },
+    {
+      "name": "python-ia",
+      "category": "python-ia",
+      "source": "./plugins/python-ia",
+      "description": "Python, data, machine learning, bots, tests automatisés."
+    },
+    {
+      "name": "qa-robot",
+      "category": "python-ia",
+      "source": "./plugins/qa-robot",
+      "description": "Tests automatisés avec Robot Framework, en plus du pack python-ia."
+    },
+    {
+      "name": "rust-cpp",
+      "category": "systeme",
+      "source": "./plugins/rust-cpp",
+      "description": "Navigation et erreurs de type pour Rust, C et C++."
+    },
+    {
+      "name": "video",
+      "category": "video",
+      "source": "./plugins/video",
+      "description": "Montage vidéo par IA avec HyperFrames."
+    },
+    {
+      "name": "threejs-skills",
+      "category": "tiers",
+      "source": {
+        "source": "github",
+        "repo": "CloudAI-X/threejs-skills",
+        "sha": "9dd1234d3a3bbc23be6d0d46bce63c2962b940c6"
+      },
+      "description": "18 skills Three.js r188 (MIT). Installé par web-3d."
+    },
+    {
+      "name": "godot-prompter",
+      "category": "tiers",
+      "source": {
+        "source": "github",
+        "repo": "jame581/GodotPrompter",
+        "sha": "c44b1fef14b518d203d1ac6fb47d3d6b0e97dd3b"
+      },
+      "description": "Skills Godot 4.x (MIT). Installé par jeu-godot."
+    },
+    {
+      "name": "minecraft-codex-skills",
+      "category": "tiers",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Jahrome907/minecraft-agent-skills.git",
+        "path": "plugins/minecraft-codex-skills",
+        "sha": "24db50c199f6fb88c538c5685c514d5925ab3d13"
+      },
+      "description": "Skills Fabric, NeoForge et Paper (MIT). Installé par minecraft."
+    },
+    {
+      "name": "emil-design",
+      "category": "tiers",
+      "strict": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/emilkowalski/skills.git",
+        "path": "skills",
+        "sha": "82d613b20ae1ef6e8c1951232d8f8edabf784f95"
+      },
+      "skills": [
+        "./prototype",
+        "./emil-design-eng",
+        "./mobile-native",
+        "./break-ui",
+        "./review-animations"
+      ],
+      "description": "5 skills choisis d'Emil Kowalski : prototypes, finition, mobile, cas limites, animations (MIT). Installé par web."
+    },
+    {
+      "name": "web-guidelines",
+      "category": "tiers",
+      "strict": false,
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vercel-labs/agent-skills.git",
+        "path": "skills",
+        "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
+      },
+      "skills": [
+        "./web-design-guidelines"
+      ],
+      "description": "Audit d'interface et d'accessibilité de Vercel. Installé par web."
+    },
+    {
+      "name": "rf-agentskills",
+      "category": "tiers",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/manykarim/robotframework-agentskills.git",
+        "path": "plugins/rf-agentskills",
+        "sha": "b1d5f82f8ade01419f3e76d33c4abadf867cbfc0"
+      },
+      "description": "Skills Robot Framework et contrôle des fichiers .robot (Apache-2.0). Installé par qa-robot."
+    }
+  ]
+}

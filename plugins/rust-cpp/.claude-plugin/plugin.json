@@ -1,0 +1,10 @@
+{
+  "name": "rust-cpp",
+  "version": "1.0.0",
+  "description": "Navigation et erreurs de type pour Rust, C et C++.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": [
+    { "name": "rust-analyzer-lsp", "marketplace": "claude-plugins-official" },
+    { "name": "clangd-lsp", "marketplace": "claude-plugins-official" }
+  ]
+}

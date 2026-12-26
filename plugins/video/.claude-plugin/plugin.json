@@ -1,0 +1,7 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "Montage vidéo par IA avec HyperFrames.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": [{ "name": "hyperframes", "marketplace": "claude-plugins-official" }]
+}

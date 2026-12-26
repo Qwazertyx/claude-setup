@@ -1,0 +1,7 @@
+{
+  "name": "jeu-godot",
+  "version": "1.0.0",
+  "description": "Jeux vidéo avec Godot 4 : prototype, tests sans affichage, exe Windows.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": ["godot-prompter"]
+}

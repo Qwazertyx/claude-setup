@@ -1,0 +1,7 @@
+{
+  "name": "minecraft",
+  "version": "1.0.0",
+  "description": "Mods, plugins et serveurs Minecraft.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": ["minecraft-codex-skills"]
+}

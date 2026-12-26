@@ -1,0 +1,28 @@
+{
+  "name": "web",
+  "version": "1.1.0",
+  "description": "Sites et apps web : design, tests navigateur, Vercel, TypeScript.",
+  "author": {
+    "name": "Qwazertyx"
+  },
+  "dependencies": [
+    {
+      "name": "frontend-design",
+      "marketplace": "claude-plugins-official"
+    },
+    {
+      "name": "playwright",
+      "marketplace": "claude-plugins-official"
+    },
+    {
+      "name": "typescript-lsp",
+      "marketplace": "claude-plugins-official"
+    },
+    {
+      "name": "vercel",
+      "marketplace": "claude-plugins-official"
+    },
+    "emil-design",
+    "web-guidelines"
+  ]
+}

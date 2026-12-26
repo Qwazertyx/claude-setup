@@ -1,0 +1,7 @@
+{
+  "name": "python-ia",
+  "version": "1.0.0",
+  "description": "Python, data, machine learning, bots, tests automatisés.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": [{ "name": "pyright-lsp", "marketplace": "claude-plugins-official" }]
+}

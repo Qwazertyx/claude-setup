@@ -1,0 +1,7 @@
+{
+  "name": "web-3d",
+  "version": "1.0.0",
+  "description": "Tout le pack web, plus Three.js.",
+  "author": { "name": "Qwazertyx" },
+  "dependencies": ["web", "threejs-skills"]
+}

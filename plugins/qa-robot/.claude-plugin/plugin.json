@@ -1,0 +1,12 @@
+{
+  "name": "qa-robot",
+  "version": "1.0.0",
+  "description": "Tests automatisés avec Robot Framework, en plus du pack python-ia.",
+  "author": {
+    "name": "Qwazertyx"
+  },
+  "dependencies": [
+    "python-ia",
+    "rf-agentskills"
+  ]
+}
